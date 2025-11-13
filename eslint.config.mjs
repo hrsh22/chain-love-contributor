@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    "external-widget/**",
+    "chain-love-upstream/**",
+    "chain-love-wiki/**",
   ]),
 ]);
 

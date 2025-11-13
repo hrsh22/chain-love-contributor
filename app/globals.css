@@ -1,26 +1,194 @@
 @import "tailwindcss";
+@import "tw-animate-css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-manrope);
+  --color-background: #FFFFFF;
+  --color-foreground: #000000;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #000000;
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #000000;
+  --color-primary: #FF6B35;
+  --color-primary-foreground: #000000;
+  --color-secondary: #4ECDC4;
+  --color-secondary-foreground: #000000;
+  --color-muted: #F7F7F7;
+  --color-muted-foreground: #666666;
+  --color-accent: #FF6B35;
+  --color-accent-foreground: #000000;
+  --color-destructive: #FF0000;
+  --color-border: #000000;
+  --color-input: #FFFFFF;
+  --color-ring: #FF6B35;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+:root {
+  --radius: 0px;
+  --brutal-border: 4px solid #000000;
+  --brutal-border-thick: 6px solid #000000;
+  --brutal-shadow: 8px 8px 0px 0px #000000;
+
+  /* Neo Brutalism Color Palette - Bright, High Contrast */
+  --info: 220 70% 50%;
+  --warning: 30 80% 55%;
+  --success: 142 100% 45%;
+  --destructive: 0 100% 50%;
+
+  --white-contrast: 0 0% 100%;
+  --black-contrast: 0 0% 0%;
+
+  /* Bright, saturated colors for Neo Brutalism */
+  --brutal-orange: #FF6B35;
+  --brutal-cyan: #4ECDC4;
+  --brutal-yellow: #FFE66D;
+  --brutal-pink: #FF6B9D;
+  --brutal-purple: #A8E6CF;
+  --brutal-blue: #4A90E2;
+  --brutal-green: #95E1D3;
+  --brutal-red: #FF0000;
+
+  --background: #FFFFFF;
+  --foreground: #000000;
+  --card: #FFFFFF;
+  --card-foreground: #000000;
+  --popover: #FFFFFF;
+  --popover-foreground: #000000;
+  --primary: #FF6B35;
+  --primary-foreground: #000000;
+  --secondary: #4ECDC4;
+  --secondary-foreground: #000000;
+  --muted: #F7F7F7;
+  --muted-foreground: #666666;
+  --accent: #FF6B35;
+  --accent-foreground: #000000;
+  --border: #000000;
+  --input: #FFFFFF;
+  --ring: #FF6B35;
+}
+
+.light {
+  --background: #FFFFFF;
+  --foreground: #000000;
+  --card: #FFFFFF;
+  --card-foreground: #000000;
+  --popover: #FFFFFF;
+  --popover-foreground: #000000;
+  --primary: #FF6B35;
+  --primary-foreground: #000000;
+  --secondary: #4ECDC4;
+  --secondary-foreground: #000000;
+  --muted: #F7F7F7;
+  --muted-foreground: #666666;
+  --accent: #FF6B35;
+  --accent-foreground: #000000;
+  --border: #000000;
+  --input: #FFFFFF;
+  --ring: #FF6B35;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+    outline-color: var(--ring);
+  }
+
+  body {
+    background: #FFFFFF;
+    color: #000000;
+    font-family: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont,
+      "Segoe UI", sans-serif;
+    min-height: 100vh;
+    letter-spacing: -0.01em;
+    font-weight: 500;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-manrope), "Segoe UI", sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.02em;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer utilities {
+  .brutal-border {
+    border: var(--brutal-border);
+  }
+
+  .brutal-border-thick {
+    border: var(--brutal-border-thick);
+  }
+
+  .brutal-shadow {
+    box-shadow: var(--brutal-shadow);
+  }
+
+  .brutal-shadow-sm {
+    box-shadow: 4px 4px 0px 0px #000000;
+  }
+
+  .brutal-shadow-lg {
+    box-shadow: 12px 12px 0px 0px #000000;
+  }
+
+  .brutal-card {
+    background: #FFFFFF;
+    border: var(--brutal-border);
+    box-shadow: var(--brutal-shadow);
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+  }
+
+  .brutal-card:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 12px 12px 0px 0px #000000;
+  }
+
+  .brutal-card:active {
+    transform: translate(0px, 0px);
+    box-shadow: 4px 4px 0px 0px #000000;
+  }
+
+  .brutal-button {
+    background: var(--brutal-orange);
+    color: #000000;
+    border: var(--brutal-border);
+    box-shadow: var(--brutal-shadow);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+  }
+
+  .brutal-button:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px 0px #000000;
+  }
+
+  .brutal-button:active {
+    transform: translate(0px, 0px);
+    box-shadow: 2px 2px 0px 0px #000000;
+  }
+
+  .brutal-input {
+    background: #FFFFFF;
+    border: var(--brutal-border);
+    box-shadow: inset 0 0 0 0 #000000;
+    font-weight: 600;
+  }
+
+  .brutal-input:focus {
+    outline: none;
+    box-shadow: inset 0 0 0 3px var(--brutal-orange), 4px 4px 0px 0px #000000;
+  }
 }
