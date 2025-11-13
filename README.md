@@ -1,6 +1,6 @@
 # Chain.Love Contributor
 
-A guided Next.js application that helps non-technical contributors propose updates to the [Chain.Love](https://github.com/Chain-Love/chain-love) infrastructure database. The tool mirrors the Chain.Love style guide, validates input with Zod, authenticates with GitHub via NextAuth, and automatically opens a pull request with the generated CSV entries.
+Chain.Love Contributor helps non-technical contributors propose updates to the [Chain.Love](https://github.com/Chain-Love/chain-love) infrastructure database. The tool mirrors the Chain.Love style guide, validates input with Zod, authenticates with GitHub via NextAuth, and automatically opens a pull request with the generated CSV entries.
 
 ## Features
 
@@ -11,7 +11,7 @@ A guided Next.js application that helps non-technical contributors propose updat
 
 ## Prerequisites
 
-- Node.js 18+
+- Node.js 20+
 - npm (or compatible package manager)
 - GitHub OAuth app configured for this project
 
