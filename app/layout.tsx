@@ -16,7 +16,7 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Chain.Love PR Helper",
+  title: "Chain.Love Contributor",
   description:
     "Submit Chain.Love provider and network entries through a guided workflow with GitHub automation.",
 };

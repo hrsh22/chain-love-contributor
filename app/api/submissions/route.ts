@@ -319,7 +319,7 @@ function buildPullRequestBody({
   );
 
   const additionalNotes = [
-    `Generated via Chain.Love submission wizard by @${contributorLogin}.`,
+    `Generated via Chain.Love Contributor by @${contributorLogin}.`,
     csvRows.length
       ? `CSV preview:\n\`\`\`csv\n${csvRows.join("\n")}\n\`\`\``
       : `No CSV diff available.`,

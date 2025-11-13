@@ -53,12 +53,12 @@ export function SubmissionRoot({ initialSession }: SubmissionRootProps) {
     }, [session]);
 
     return (
-        <div className="mx-auto flex min-h-screen w-full max-w-6xl flex-col px-6 pb-16 pt-10 bg-white">
-            <header className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between border-b-4 border-black pb-8">
+        <div className="mx-auto flex min-h-screen w-full max-w-6xl flex-col px-6 pb-16 pt-10">
+            <header className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between border-b border-gray-6 pb-8 dash-bottom-accent">
                 <div>
-                    <span className="text-xs font-black uppercase tracking-[0.3em] text-[#FF6B35]">Chain.Love</span>
-                    <h1 className="mt-2 text-3xl font-black text-black md:text-5xl">Pull Request Submission Helper</h1>
-                    <p className="mt-3 max-w-3xl text-sm font-semibold text-black md:text-base">
+                    <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#FF6B35]">Chain.Love</span>
+                    <h1 className="mt-2 text-3xl font-semibold text-contrast-white md:text-4xl">Chain.Love Contributor</h1>
+                    <p className="mt-3 max-w-3xl text-sm text-gray-11 md:text-base">
                         Guiding non-technical contributors through the Chain.Love style guide to add providers, categories, and overrides without
                         touching Git.
                     </p>

@@ -1,4 +1,4 @@
-# Chain.Love PR Submission Helper
+# Chain.Love Contributor
 
 A guided Next.js application that helps non-technical contributors propose updates to the [Chain.Love](https://github.com/Chain-Love/chain-love) infrastructure database. The tool mirrors the Chain.Love style guide, validates input with Zod, authenticates with GitHub via NextAuth, and automatically opens a pull request with the generated CSV entries.
 
